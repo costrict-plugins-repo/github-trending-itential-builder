@@ -1,0 +1,119 @@
+# =============================================================================
+# OS Generated Files
+# =============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# =============================================================================
+# Editor and IDE
+# =============================================================================
+# JetBrains (IntelliJ, PyCharm, GoLand, etc.)
+.idea/
+
+# VS Code (uncomment to ignore all settings, or keep to share workspace config)
+# .vscode/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+\#*\#
+.#*
+
+# =============================================================================
+# Security - NEVER commit these
+# =============================================================================
+.env
+.env.*
+!.env.example
+.auth.json
+.auth.curl
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.yaml
+secrets.yml
+
+# =============================================================================
+# Logs and Databases
+# =============================================================================
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+
+# =============================================================================
+# Build Artifacts and Caches
+# =============================================================================
+dist/
+build/
+out/
+.cache/
+*.tmp
+*.temp
+
+# =============================================================================
+# Test Coverage
+# =============================================================================
+coverage/
+htmlcov/
+.coverage
+*.cover
+
+# =============================================================================
+# Platform and Use-Case Runtime Data
+# =============================================================================
+# Pulled from live platform — not committed, regenerated via scripts/
+platform/
+use-cases/
+
+# =============================================================================
+# Evals (kept locally, not in the repo)
+# =============================================================================
+evals/
+
+# =============================================================================
+# Python (scripts/)
+# =============================================================================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# =============================================================================
+# MAINTAINER: Add language-specific patterns below
+# =============================================================================
+# Examples:
+#
+# Node.js:
+#   node_modules/
+#   npm-debug.log
+#   .npm/
+#
+# Go:
+#   vendor/
+#   *.exe
+#
+# Rust:
+#   target/
+#   Cargo.lock (for libraries only)
+
+# =============================================================================
+# Personal skill customization (see docs/customization.md)
+# =============================================================================
+# custom/dev/ is personal by definition -- never commit it to a shared copy.
+# custom/org/ and custom/team/ are meant to be committed in a customer's copy.
+skills/*/custom/dev/*
+!skills/*/custom/dev/.gitkeep
